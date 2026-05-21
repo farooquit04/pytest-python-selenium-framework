@@ -60,8 +60,5 @@ filterwarnings = [
     "ignore::FutureWarning",
     "ignore::PendingDeprecationWarning"
 ]
-
-[tool.pytest.config]
-type = ["local", "firefox", "remote"]  # Define a custom command line option for driver types as a list
 [tool.poetry.scripts]
 psaf = "utils.cli:main"
